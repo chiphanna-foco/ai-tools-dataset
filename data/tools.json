@@ -1,0 +1,1721 @@
+{
+  "_meta": {
+    "description": "Open dataset of AI tools with pricing tiers, features, integrations, profession fit, alternatives, and source URLs. Canonical source: https://use-ai-for.com",
+    "schema": "slug -> { pricingTiers, features, integrations, professionFit, alternatives, sources, verifiedAt }",
+    "toolCount": 27,
+    "generatedAt": "2026-07-09",
+    "canonicalSource": "https://use-ai-for.com",
+    "license": "CC-BY-4.0"
+  },
+  "jobber": {
+    "pricingTiers": [
+      {
+        "name": "Lite",
+        "price": 19,
+        "billingPeriod": "month",
+        "features": [
+          "Basic invoicing",
+          "Client management"
+        ]
+      },
+      {
+        "name": "Core",
+        "price": 69,
+        "billingPeriod": "month",
+        "features": [
+          "Scheduling",
+          "Invoicing",
+          "Payments",
+          "Client hub"
+        ]
+      },
+      {
+        "name": "Connect",
+        "price": 169,
+        "billingPeriod": "month",
+        "features": [
+          "Automated follow-ups",
+          "Online booking",
+          "Job costing",
+          "Two-way texting"
+        ]
+      },
+      {
+        "name": "Grow",
+        "price": 349,
+        "billingPeriod": "month",
+        "features": [
+          "Advanced reporting",
+          "Lead management",
+          "Campaign automation"
+        ]
+      }
+    ],
+    "features": [
+      "Scheduling and dispatch",
+      "Invoicing and payments",
+      "CRM",
+      "Online booking",
+      "Two-way texting",
+      "AI Receptionist ($99/month add-on)",
+      "Jobber Voice",
+      "Automated reminders",
+      "Job costing",
+      "Client hub portal"
+    ],
+    "integrations": [
+      "QuickBooks",
+      "Stripe",
+      "PayPal",
+      "Mailchimp",
+      "Google Calendar",
+      "Zapier",
+      "CompanyCam"
+    ],
+    "professionFit": [
+      "HVAC",
+      "Plumbing",
+      "Electrical",
+      "Landscaping",
+      "Cleaning",
+      "Pest control",
+      "Roofing",
+      "Handyman",
+      "Home services broadly"
+    ],
+    "alternatives": [
+      "Housecall Pro",
+      "ServiceTitan",
+      "Workiz",
+      "FieldPulse",
+      "ServiceM8"
+    ],
+    "sources": [
+      "https://www.getjobber.com/affiliates/",
+      "https://jobber.partnerstack.com/?group=baseaffiliate",
+      "https://www.prnewswire.com/news-releases/jobber-launches-its-first-ever-in-person-customer-conference-302794419.html"
+    ],
+    "verifiedAt": "2026-07-09"
+  },
+  "housecall-pro": {
+    "pricingTiers": [
+      {
+        "name": "Basic",
+        "price": 49,
+        "billingPeriod": "month",
+        "features": [
+          "Scheduling",
+          "Invoicing",
+          "Payments",
+          "Mobile app"
+        ]
+      },
+      {
+        "name": "Essentials",
+        "price": 129,
+        "billingPeriod": "month",
+        "features": [
+          "All Basic features",
+          "Recurring service plans",
+          "Reporting",
+          "Online booking"
+        ]
+      },
+      {
+        "name": "Max",
+        "price": null,
+        "billingPeriod": "custom",
+        "features": [
+          "All Essentials features",
+          "Advanced AI",
+          "API access",
+          "Custom integrations"
+        ]
+      }
+    ],
+    "features": [
+      "Scheduling and dispatch",
+      "Invoicing and payments",
+      "CRM",
+      "Rebuilt mobile app (2026)",
+      "Route-based scheduling",
+      "Job photo reporting",
+      "AI campaign triggers",
+      "Online booking",
+      "Two-way texting",
+      "Estimates"
+    ],
+    "integrations": [
+      "QuickBooks",
+      "Google Calendar",
+      "Stripe",
+      "Zapier",
+      "CompanyCam"
+    ],
+    "professionFit": [
+      "HVAC",
+      "Plumbing",
+      "Electrical",
+      "Cleaning",
+      "Landscaping",
+      "Pest control",
+      "Roofing",
+      "Handyman"
+    ],
+    "alternatives": [
+      "Jobber",
+      "ServiceTitan",
+      "Workiz",
+      "FieldPulse"
+    ],
+    "sources": [
+      "https://www.housecallpro.com/partner/",
+      "https://market.partnerstack.com/program/housecallpro",
+      "https://www.globenewswire.com/news-release/2026/05/27/3302009/0/en/housecall-pro-unveils-platform-redesign-at-built-to-last-spring-summit-2026.html"
+    ],
+    "verifiedAt": "2026-07-03"
+  },
+  "servicetitan": {
+    "pricingTiers": [
+      {
+        "name": "Enterprise",
+        "price": null,
+        "billingPeriod": "custom",
+        "features": [
+          "Scheduling",
+          "Dispatch",
+          "Invoicing",
+          "CRM",
+          "Payroll",
+          "Marketing",
+          "Reporting",
+          "Marketplace integrations (500+)"
+        ]
+      }
+    ],
+    "features": [
+      "Scheduling and dispatch",
+      "Invoicing and payments",
+      "CRM",
+      "Marketing automation",
+      "Payroll integration",
+      "AI recommendations",
+      "ServiceTitan Marketplace (500+ integrations)",
+      "Xactimate integration (Summer 2026)",
+      "Multi-location support",
+      "Call recording and coaching"
+    ],
+    "integrations": [
+      "QuickBooks",
+      "Xactimate (Summer 2026)",
+      "Miter (payroll/workforce)",
+      "Broccoli AI",
+      "Contractor Commerce",
+      "300+ marketplace partners"
+    ],
+    "professionFit": [
+      "HVAC",
+      "Plumbing",
+      "Electrical",
+      "Roofing",
+      "Pest control",
+      "Chimney",
+      "Garage door",
+      "Commercial contractors"
+    ],
+    "alternatives": [
+      "Jobber",
+      "Housecall Pro",
+      "FieldEdge",
+      "BuildOps (commercial)"
+    ],
+    "sources": [
+      "https://www.servicetitan.com/referrals",
+      "https://marketplace.servicetitan.com/",
+      "https://www.servicetitan.com/partners"
+    ],
+    "verifiedAt": "2026-07-09"
+  },
+  "glossgenius": {
+    "pricingTiers": [
+      {
+        "name": "Standard",
+        "price": 24,
+        "billingPeriod": "month",
+        "features": [
+          "Online booking",
+          "Client management",
+          "Payments",
+          "Basic marketing"
+        ]
+      },
+      {
+        "name": "Gold",
+        "price": 48,
+        "billingPeriod": "month",
+        "features": [
+          "All Standard",
+          "Branded app",
+          "Advanced analytics",
+          "Team features"
+        ]
+      }
+    ],
+    "features": [
+      "Online booking",
+      "Client management",
+      "Payments",
+      "Marketing tools",
+      "Branded booking page",
+      "Team scheduling",
+      "Analytics",
+      "Card reader included"
+    ],
+    "integrations": [
+      "Stripe",
+      "Google Calendar",
+      "Instagram"
+    ],
+    "professionFit": [
+      "Hair salons",
+      "Nail salons",
+      "Estheticians",
+      "Massage therapists",
+      "Beauty professionals",
+      "Independent barbers"
+    ],
+    "alternatives": [
+      "Fresha",
+      "Vagaro",
+      "Mindbody",
+      "Phorest",
+      "Booksy"
+    ],
+    "sources": [
+      "https://glossgenius.com/"
+    ],
+    "verifiedAt": "2026-05-12"
+  },
+  "spellbook": {
+    "pricingTiers": [
+      {
+        "name": "Starter",
+        "price": 79,
+        "billingPeriod": "month",
+        "features": [
+          "AI contract drafting",
+          "Clause suggestions",
+          "Contract review"
+        ]
+      },
+      {
+        "name": "Pro",
+        "price": 149,
+        "billingPeriod": "month",
+        "features": [
+          "All Starter",
+          "Unlimited documents",
+          "Priority support"
+        ]
+      },
+      {
+        "name": "Business",
+        "price": null,
+        "billingPeriod": "custom",
+        "features": [
+          "All Pro",
+          "Team features",
+          "SSO",
+          "Custom training"
+        ]
+      }
+    ],
+    "features": [
+      "AI contract drafting in Microsoft Word",
+      "Clause library",
+      "Contract review",
+      "Risk flagging",
+      "Missing clause detection",
+      "Negotiation suggestions"
+    ],
+    "integrations": [
+      "Microsoft Word",
+      "DocuSign"
+    ],
+    "professionFit": [
+      "Lawyers",
+      "Legal professionals",
+      "Law firms",
+      "In-house counsel"
+    ],
+    "alternatives": [
+      "Harvey AI",
+      "Clio",
+      "MyCase",
+      "Ironclad"
+    ],
+    "sources": [
+      "https://www.spellbook.legal/"
+    ],
+    "verifiedAt": "2026-05-12"
+  },
+  "mycase": {
+    "pricingTiers": [
+      {
+        "name": "Basic",
+        "price": 39,
+        "billingPeriod": "month",
+        "features": [
+          "Case management",
+          "Client portal",
+          "Billing",
+          "Calendaring"
+        ]
+      },
+      {
+        "name": "Pro",
+        "price": 69,
+        "billingPeriod": "month",
+        "features": [
+          "All Basic",
+          "Time tracking",
+          "Expense tracking",
+          "Reporting"
+        ]
+      },
+      {
+        "name": "Advanced",
+        "price": 89,
+        "billingPeriod": "month",
+        "features": [
+          "All Pro",
+          "Lead management",
+          "E-signature",
+          "Advanced analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Case management",
+      "Client portal",
+      "Time and billing",
+      "E-signature",
+      "Lead intake",
+      "Calendaring",
+      "Document management",
+      "Reporting"
+    ],
+    "integrations": [
+      "QuickBooks",
+      "Google Drive",
+      "Dropbox",
+      "LawPay",
+      "Outlook"
+    ],
+    "professionFit": [
+      "Law firms",
+      "Solo attorneys",
+      "Legal professionals"
+    ],
+    "alternatives": [
+      "Clio",
+      "Spellbook",
+      "Lawmatics",
+      "PracticePanther"
+    ],
+    "sources": [
+      "https://www.mycase.com/partners/"
+    ],
+    "verifiedAt": "2026-05-12"
+  },
+  "lawmatics": {
+    "pricingTiers": [
+      {
+        "name": "Core",
+        "price": 149,
+        "billingPeriod": "month",
+        "features": [
+          "CRM",
+          "Lead intake",
+          "Automated follow-ups",
+          "E-signature"
+        ]
+      },
+      {
+        "name": "Pro",
+        "price": null,
+        "billingPeriod": "custom",
+        "features": [
+          "All Core",
+          "Advanced automation",
+          "Reporting",
+          "Integrations"
+        ]
+      }
+    ],
+    "features": [
+      "Legal CRM",
+      "Client intake automation",
+      "Automated follow-ups",
+      "E-signature",
+      "Pipeline management",
+      "Reporting",
+      "Email/SMS campaigns"
+    ],
+    "integrations": [
+      "Clio",
+      "MyCase",
+      "PracticePanther",
+      "Outlook",
+      "Gmail"
+    ],
+    "professionFit": [
+      "Law firms",
+      "Solo attorneys",
+      "Legal professionals"
+    ],
+    "alternatives": [
+      "Clio",
+      "MyCase",
+      "HubSpot (adapted for legal)"
+    ],
+    "sources": [
+      "https://www.lawmatics.com/partners/affiliate"
+    ],
+    "verifiedAt": "2026-05-12"
+  },
+  "ramp": {
+    "pricingTiers": [
+      {
+        "name": "Free",
+        "price": 0,
+        "billingPeriod": "month",
+        "features": [
+          "Corporate cards",
+          "Expense management",
+          "Basic reporting",
+          "Bill pay"
+        ]
+      },
+      {
+        "name": "Plus",
+        "price": 15,
+        "billingPeriod": "month",
+        "features": [
+          "All Free",
+          "Advanced workflows",
+          "Integrations",
+          "Custom limits"
+        ]
+      },
+      {
+        "name": "Enterprise",
+        "price": null,
+        "billingPeriod": "custom",
+        "features": [
+          "All Plus",
+          "SSO",
+          "Dedicated support",
+          "Custom API"
+        ]
+      }
+    ],
+    "features": [
+      "Corporate cards",
+      "Expense management",
+      "Bill pay",
+      "Vendor management",
+      "AI spend insights",
+      "Accounting automation",
+      "Approval workflows",
+      "Travel management"
+    ],
+    "integrations": [
+      "QuickBooks",
+      "Xero",
+      "NetSuite",
+      "Sage",
+      "Slack",
+      "Rippling"
+    ],
+    "professionFit": [
+      "Accounting firms",
+      "Finance teams",
+      "Small and mid-size businesses",
+      "Startups"
+    ],
+    "alternatives": [
+      "Brex",
+      "Divvy",
+      "Expensify",
+      "BILL"
+    ],
+    "sources": [
+      "https://ramp.com/accounting-partners"
+    ],
+    "verifiedAt": "2026-05-12"
+  },
+  "canopy": {
+    "pricingTiers": [
+      {
+        "name": "Core",
+        "price": null,
+        "billingPeriod": "custom",
+        "features": [
+          "Client management",
+          "Document management",
+          "Time tracking",
+          "Billing"
+        ]
+      },
+      {
+        "name": "Full Suite",
+        "price": null,
+        "billingPeriod": "custom",
+        "features": [
+          "All Core",
+          "Tax resolution tools",
+          "E-signatures",
+          "Client portal",
+          "Workflows"
+        ]
+      }
+    ],
+    "features": [
+      "Tax practice management",
+      "Client portal",
+      "Document management",
+      "Time and billing",
+      "Tax resolution tools",
+      "E-signatures",
+      "Workflow automation",
+      "Reporting"
+    ],
+    "integrations": [
+      "QuickBooks",
+      "Drake Tax",
+      "Lacerte",
+      "ProConnect",
+      "Dropbox"
+    ],
+    "professionFit": [
+      "CPAs",
+      "Tax preparers",
+      "Accounting firms",
+      "Tax resolution professionals"
+    ],
+    "alternatives": [
+      "TaxDome",
+      "Karbon",
+      "Practice Ignition"
+    ],
+    "sources": [
+      "https://www.getcanopy.com/partners/"
+    ],
+    "verifiedAt": "2026-05-12"
+  },
+  "nicejob": {
+    "pricingTiers": [
+      {
+        "name": "Starter",
+        "price": 75,
+        "billingPeriod": "month",
+        "features": [
+          "Automated review requests",
+          "SMS/email campaigns",
+          "Basic reputation monitoring"
+        ]
+      },
+      {
+        "name": "Grow",
+        "price": 125,
+        "billingPeriod": "month",
+        "features": [
+          "All Starter",
+          "Referral campaigns",
+          "Advanced reporting",
+          "Integrations"
+        ]
+      }
+    ],
+    "features": [
+      "Automated review invitations via SMS/email",
+      "Referral campaigns",
+      "Reputation monitoring",
+      "Google review automation",
+      "Widget for website",
+      "Integration with FSM tools"
+    ],
+    "integrations": [
+      "Jobber",
+      "Housecall Pro",
+      "FieldPulse",
+      "QuickBooks",
+      "ServiceM8"
+    ],
+    "professionFit": [
+      "Home services",
+      "HVAC",
+      "Plumbing",
+      "Electrical",
+      "Landscaping",
+      "Any service business dependent on Google reviews"
+    ],
+    "alternatives": [
+      "Birdeye",
+      "Podium",
+      "Grade.us",
+      "Broadly"
+    ],
+    "sources": [
+      "https://get.nicejob.com/partners",
+      "https://help.nicejob.com/en/articles/3124113-referral-and-partner-sales-program",
+      "https://market.partnerstack.com/page/nicejob"
+    ],
+    "verifiedAt": "2026-07-09"
+  },
+  "workiz": {
+    "pricingTiers": [
+      {
+        "name": "Starter",
+        "price": 45,
+        "billingPeriod": "month",
+        "features": [
+          "Scheduling",
+          "Invoicing",
+          "Payments",
+          "Mobile app"
+        ]
+      },
+      {
+        "name": "Team",
+        "price": 95,
+        "billingPeriod": "month",
+        "features": [
+          "All Starter",
+          "GPS tracking",
+          "Reporting",
+          "Team management"
+        ]
+      },
+      {
+        "name": "Business",
+        "price": 195,
+        "billingPeriod": "month",
+        "features": [
+          "All Team",
+          "Workiz Genius AI",
+          "Advanced automation",
+          "Priority support"
+        ]
+      }
+    ],
+    "features": [
+      "Scheduling and dispatch",
+      "Invoicing and payments",
+      "CRM",
+      "GPS tracking",
+      "Workiz Genius AI (work order summaries, recommendations)",
+      "Two-way texting",
+      "Online booking",
+      "Reporting"
+    ],
+    "integrations": [
+      "QuickBooks",
+      "Google Calendar",
+      "Stripe",
+      "Zapier"
+    ],
+    "professionFit": [
+      "Appliance repair",
+      "Locksmith",
+      "HVAC",
+      "Plumbing",
+      "Cleaning",
+      "Pest control",
+      "Junk removal",
+      "Handyman"
+    ],
+    "alternatives": [
+      "Jobber",
+      "Housecall Pro",
+      "FieldPulse",
+      "ServiceM8"
+    ],
+    "sources": [
+      "https://www.workiz.com/partners/join-partner-program/",
+      "https://www.workiz.com/blog/workiz-genius-transforms-field-service-with-ai/"
+    ],
+    "verifiedAt": "2026-07-01"
+  },
+  "gohighlevel": {
+    "pricingTiers": [
+      {
+        "name": "Starter",
+        "price": 97,
+        "billingPeriod": "month",
+        "features": [
+          "CRM",
+          "Email/SMS campaigns",
+          "Funnels",
+          "Appointment booking",
+          "Pipelines"
+        ]
+      },
+      {
+        "name": "Unlimited",
+        "price": 297,
+        "billingPeriod": "month",
+        "features": [
+          "All Starter",
+          "Unlimited sub-accounts",
+          "White-label desktop app",
+          "API access"
+        ]
+      },
+      {
+        "name": "SaaS Pro",
+        "price": 497,
+        "billingPeriod": "month",
+        "features": [
+          "All Unlimited",
+          "SaaS mode (resell as white-label)",
+          "Automated sub-account creation"
+        ]
+      }
+    ],
+    "features": [
+      "CRM and pipelines",
+      "SMS and email marketing",
+      "Funnel and website builder",
+      "Appointment booking",
+      "Reputation management",
+      "Social media scheduling",
+      "White-label SaaS reselling",
+      "Two-tier affiliate structure"
+    ],
+    "integrations": [
+      "Stripe",
+      "Google",
+      "Facebook",
+      "Zapier",
+      "Twilio",
+      "Mailgun"
+    ],
+    "professionFit": [
+      "Marketing agencies",
+      "Consultants serving home service businesses",
+      "HVAC/plumbing/roofing marketing agencies",
+      "Business coaches"
+    ],
+    "alternatives": [
+      "HubSpot",
+      "ActiveCampaign",
+      "ClickFunnels",
+      "Keap"
+    ],
+    "sources": [
+      "https://www.gohighlevel.com/joinaffiliate",
+      "https://www.gohighlevel.ai/blog/gohighlevel-affiliate-program",
+      "https://netpartners.marketing/gohighlevel-affiliate-program/"
+    ],
+    "verifiedAt": "2026-07-09"
+  },
+  "goodcall": {
+    "pricingTiers": [
+      {
+        "name": "Base",
+        "price": 59,
+        "billingPeriod": "month",
+        "features": [
+          "AI phone agent",
+          "Call answering",
+          "FAQ handling",
+          "Appointment booking"
+        ]
+      },
+      {
+        "name": "Pro",
+        "price": 79,
+        "billingPeriod": "month",
+        "features": [
+          "All Base",
+          "Drag-and-drop workflow builder",
+          "Advanced routing",
+          "Reporting"
+        ]
+      }
+    ],
+    "features": [
+      "AI phone agent",
+      "Virtual receptionist",
+      "Inbound call answering",
+      "FAQ responses",
+      "Appointment booking",
+      "Human routing",
+      "Drag-and-drop workflow builder",
+      "No engineering required"
+    ],
+    "integrations": [
+      "Calendar systems",
+      "CRM tools (varies)"
+    ],
+    "professionFit": [
+      "Plumbing",
+      "HVAC",
+      "Electrical",
+      "Cleaning",
+      "Restaurants",
+      "Healthcare",
+      "Legal",
+      "Service businesses broadly"
+    ],
+    "alternatives": [
+      "Rosie AI",
+      "My AI Front Desk",
+      "Upfirst",
+      "Smith.ai",
+      "Breezy AI"
+    ],
+    "sources": [
+      "https://www.goodcall.com/ai-phone-agent-affiliate-program",
+      "https://goodcallai.tolt.io"
+    ],
+    "verifiedAt": "2026-07-03"
+  },
+  "upfirst": {
+    "pricingTiers": [
+      {
+        "name": "Budget",
+        "price": 30,
+        "billingPeriod": "month",
+        "features": [
+          "AI call answering",
+          "Appointment booking",
+          "FAQ handling",
+          "Basic routing"
+        ]
+      }
+    ],
+    "features": [
+      "Budget AI answering service",
+      "Inbound call handling",
+      "Appointment booking",
+      "FAQ responses",
+      "Human routing",
+      "Auto-tracking affiliate portal"
+    ],
+    "integrations": [],
+    "professionFit": [
+      "HVAC",
+      "Plumbing",
+      "Electrical",
+      "Roofing",
+      "Landscaping",
+      "Cleaning",
+      "Pest control",
+      "Handyman",
+      "Any contractor that misses calls"
+    ],
+    "alternatives": [
+      "Rosie AI",
+      "Goodcall",
+      "Breezy AI",
+      "My AI Front Desk",
+      "Smith.ai"
+    ],
+    "sources": [
+      "https://upfirst.ai/affiliate-program",
+      "https://upfirst.ai/"
+    ],
+    "verifiedAt": "2026-07-09"
+  },
+  "servicem8": {
+    "pricingTiers": [
+      {
+        "name": "Free",
+        "price": 0,
+        "billingPeriod": "month",
+        "features": [
+          "5 jobs/month",
+          "Basic scheduling",
+          "Invoicing"
+        ]
+      },
+      {
+        "name": "Starter",
+        "price": 29,
+        "billingPeriod": "month",
+        "features": [
+          "50 jobs/month",
+          "Scheduling",
+          "Invoicing",
+          "Payments"
+        ]
+      },
+      {
+        "name": "Growing",
+        "price": 99,
+        "billingPeriod": "month",
+        "features": [
+          "150 jobs/month",
+          "All Starter features",
+          "Automation"
+        ]
+      },
+      {
+        "name": "Premium",
+        "price": 349,
+        "billingPeriod": "month",
+        "features": [
+          "500 jobs/month",
+          "All Growing features",
+          "Advanced reporting"
+        ]
+      }
+    ],
+    "features": [
+      "Job management",
+      "Scheduling",
+      "Invoicing",
+      "Client communications",
+      "Automation",
+      "Quote management",
+      "GPS tracking"
+    ],
+    "integrations": [
+      "Xero",
+      "QuickBooks",
+      "Stripe",
+      "Google Calendar"
+    ],
+    "professionFit": [
+      "Electricians",
+      "Plumbers",
+      "HVAC",
+      "Cleaning",
+      "Pest control",
+      "Trades broadly"
+    ],
+    "alternatives": [
+      "Jobber",
+      "Housecall Pro",
+      "FieldPulse"
+    ],
+    "sources": [
+      "https://market.partnerstack.com/page/servicem8"
+    ],
+    "verifiedAt": "2026-05-12"
+  },
+  "fieldpulse": {
+    "pricingTiers": [
+      {
+        "name": "Starter",
+        "price": 99,
+        "billingPeriod": "month",
+        "features": [
+          "Scheduling",
+          "Invoicing",
+          "Payments",
+          "Mobile app",
+          "CRM"
+        ]
+      },
+      {
+        "name": "Pro",
+        "price": 199,
+        "billingPeriod": "month",
+        "features": [
+          "All Starter",
+          "Estimates",
+          "QuickBooks integration",
+          "Advanced reporting"
+        ]
+      },
+      {
+        "name": "Enterprise",
+        "price": null,
+        "billingPeriod": "custom",
+        "features": [
+          "All Pro",
+          "API access",
+          "Custom integrations",
+          "Dedicated support"
+        ]
+      }
+    ],
+    "features": [
+      "Scheduling",
+      "Invoicing",
+      "Payments",
+      "CRM",
+      "Estimates",
+      "QuickBooks integration",
+      "Google Calendar sync",
+      "Stripe integration",
+      "Mobile app"
+    ],
+    "integrations": [
+      "QuickBooks",
+      "Google Calendar",
+      "Stripe",
+      "NiceJob"
+    ],
+    "professionFit": [
+      "HVAC",
+      "Plumbing",
+      "Electrical",
+      "Cleaning",
+      "Pest control",
+      "Landscaping",
+      "Handyman"
+    ],
+    "alternatives": [
+      "Jobber",
+      "Housecall Pro",
+      "Workiz",
+      "ServiceM8"
+    ],
+    "sources": [
+      "https://fieldpulse.referral-factory.com/cLcwUEoh"
+    ],
+    "verifiedAt": "2026-07-03"
+  },
+  "buildertrend": {
+    "pricingTiers": [
+      {
+        "name": "Essential",
+        "price": 199,
+        "billingPeriod": "month",
+        "features": [
+          "Project management",
+          "Scheduling",
+          "Client portal"
+        ]
+      },
+      {
+        "name": "Advanced",
+        "price": 499,
+        "billingPeriod": "month",
+        "features": [
+          "All Essential features",
+          "Financial tools",
+          "Estimating"
+        ]
+      },
+      {
+        "name": "Complete",
+        "price": 799,
+        "billingPeriod": "month",
+        "features": [
+          "All Advanced features",
+          "Advanced reporting",
+          "API access"
+        ]
+      }
+    ],
+    "features": [
+      "Project management",
+      "Scheduling",
+      "Estimating",
+      "Budgeting",
+      "Client portal",
+      "Subcontractor management",
+      "Daily logs",
+      "Document storage",
+      "Warranty management"
+    ],
+    "integrations": [
+      "QuickBooks",
+      "Xero",
+      "DocuSign",
+      "Dropbox",
+      "Google Calendar"
+    ],
+    "professionFit": [
+      "Residential home builders",
+      "Remodelers",
+      "Specialty contractors",
+      "General contractors"
+    ],
+    "alternatives": [
+      "Procore",
+      "CoConstruct",
+      "BuilderPad"
+    ],
+    "sources": [
+      "https://buildertrend.com/partners/"
+    ],
+    "verifiedAt": "2026-05-12"
+  },
+  "breezy-ai": {
+    "pricingTiers": [],
+    "features": [
+      "24/7 AI phone receptionist",
+      "Lead capture",
+      "Appointment booking",
+      "Inbound call handling",
+      "AI front office for service businesses"
+    ],
+    "integrations": [],
+    "professionFit": [
+      "HVAC",
+      "Plumbing",
+      "Electrical",
+      "Cleaning",
+      "Landscaping",
+      "Pest control",
+      "Home services broadly"
+    ],
+    "alternatives": [
+      "Rosie AI",
+      "My AI Front Desk",
+      "Goodcall",
+      "Smith.ai",
+      "Upfirst"
+    ],
+    "sources": [
+      "https://www.getbreezy.app/",
+      "https://app.getbreezy.app/home/affiliate"
+    ],
+    "verifiedAt": "2026-07-09"
+  },
+  "roooster": {
+    "pricingTiers": [
+      {
+        "name": "Solo",
+        "price": 29,
+        "billingPeriod": "month",
+        "features": [
+          "AI quoting (photo/address-to-estimate)",
+          "Scheduling",
+          "Work orders",
+          "Invoicing",
+          "Online booking"
+        ]
+      },
+      {
+        "name": "Small Team",
+        "price": 79,
+        "billingPeriod": "month",
+        "features": [
+          "All Solo",
+          "Up to 5 techs",
+          "Dispatch",
+          "Route optimization",
+          "CRM"
+        ]
+      },
+      {
+        "name": "Growth",
+        "price": 169,
+        "billingPeriod": "month",
+        "features": [
+          "All Small Team",
+          "Larger team operations",
+          "Advanced features"
+        ]
+      }
+    ],
+    "features": [
+      "AI-powered quoting (photo/address to estimate, Good/Better/Best)",
+      "Drag-and-drop scheduling and dispatch",
+      "Route optimization",
+      "Work order management",
+      "CRM",
+      "Online booking",
+      "Mobile field access",
+      "Invoicing",
+      "Integrated payments"
+    ],
+    "integrations": [],
+    "professionFit": [
+      "HVAC",
+      "Plumbing",
+      "Electrical",
+      "Roofing",
+      "Lawn care",
+      "Pest control",
+      "Pressure washing",
+      "20+ home service trades"
+    ],
+    "alternatives": [
+      "Jobber",
+      "Housecall Pro",
+      "FieldPulse",
+      "ServiceM8",
+      "Workiz"
+    ],
+    "sources": [
+      "https://roooster.ai",
+      "https://natlawreview.com/press-releases/roooster-launches-ai-powered-field-service-software"
+    ],
+    "verifiedAt": "2026-07-09"
+  },
+  "avoca-ai": {
+    "pricingTiers": [
+      {
+        "name": "Affiliate",
+        "price": null,
+        "billingPeriod": "custom",
+        "features": [
+          "Content partnership tier; commission rate not disclosed"
+        ]
+      },
+      {
+        "name": "Strategic Partner",
+        "price": null,
+        "billingPeriod": "custom",
+        "features": [
+          "Deeper integration partnership"
+        ]
+      },
+      {
+        "name": "Alliance Partner",
+        "price": null,
+        "billingPeriod": "custom",
+        "features": [
+          "Enterprise-level alliance"
+        ]
+      }
+    ],
+    "features": [
+      "AI voice agents for CSRs",
+      "Inbound call automation",
+      "Job booking",
+      "After-hours coverage",
+      "CSR coaching and QA",
+      "ServiceTitan and Housecall Pro integration"
+    ],
+    "integrations": [
+      "ServiceTitan",
+      "Housecall Pro"
+    ],
+    "professionFit": [
+      "HVAC",
+      "Plumbing",
+      "Electrical",
+      "Home services with $3M+ revenue and 2+ CSRs"
+    ],
+    "alternatives": [
+      "Broccoli AI",
+      "Rosie AI",
+      "Smith.ai",
+      "Goodcall"
+    ],
+    "sources": [
+      "https://www.avoca.ai/partnership-program"
+    ],
+    "verifiedAt": "2026-07-09"
+  },
+  "vagaro": {
+    "pricingTiers": [
+      {
+        "name": "1 User",
+        "price": 30,
+        "billingPeriod": "month",
+        "features": [
+          "Booking",
+          "POS",
+          "Client management",
+          "Basic reports"
+        ]
+      },
+      {
+        "name": "2 Users",
+        "price": 40,
+        "billingPeriod": "month",
+        "features": [
+          "All 1-User",
+          "Team scheduling"
+        ]
+      },
+      {
+        "name": "7+ Users",
+        "price": 90,
+        "billingPeriod": "month",
+        "features": [
+          "All features",
+          "Advanced reporting",
+          "Multiple locations"
+        ]
+      }
+    ],
+    "features": [
+      "Online booking",
+      "POS",
+      "Client management",
+      "Marketing",
+      "Marketplace listing",
+      "Forms",
+      "Inventory",
+      "Payroll integration"
+    ],
+    "integrations": [
+      "QuickBooks",
+      "Google Calendar",
+      "Stripe",
+      "Apple Pay",
+      "Google Pay"
+    ],
+    "professionFit": [
+      "Salons",
+      "Spas",
+      "Fitness studios",
+      "Gyms",
+      "Wellness professionals"
+    ],
+    "alternatives": [
+      "Mindbody",
+      "GlossGenius",
+      "Fresha",
+      "Phorest"
+    ],
+    "sources": [
+      "https://www.vagaro.com/"
+    ],
+    "verifiedAt": "2026-05-12"
+  },
+  "fresha": {
+    "pricingTiers": [
+      {
+        "name": "Free",
+        "price": 0,
+        "billingPeriod": "month",
+        "features": [
+          "Booking management",
+          "Client management",
+          "POS"
+        ]
+      },
+      {
+        "name": "Marketplace",
+        "price": null,
+        "billingPeriod": "per-booking",
+        "features": [
+          "Listed on Fresha marketplace",
+          "New client bookings",
+          "20% fee per new client"
+        ]
+      }
+    ],
+    "features": [
+      "Online booking",
+      "Client management",
+      "POS",
+      "Inventory",
+      "Staff management",
+      "Marketing campaigns",
+      "Marketplace listing",
+      "Payment processing (1.29% + $0.20)"
+    ],
+    "integrations": [
+      "Google",
+      "Instagram",
+      "Facebook",
+      "Stripe"
+    ],
+    "professionFit": [
+      "Salons",
+      "Spas",
+      "Barbershops",
+      "Tattoo studios",
+      "Wellness businesses"
+    ],
+    "alternatives": [
+      "GlossGenius",
+      "Vagaro",
+      "Mindbody",
+      "Phorest"
+    ],
+    "sources": [
+      "https://partners.fresha.com/"
+    ],
+    "verifiedAt": "2026-05-12"
+  },
+  "fieldedge": {
+    "pricingTiers": [
+      {
+        "name": "Custom",
+        "price": null,
+        "billingPeriod": "custom",
+        "features": [
+          "Scheduling",
+          "Dispatch",
+          "Invoicing",
+          "Flat-rate pricing",
+          "QuickBooks integration"
+        ]
+      }
+    ],
+    "features": [
+      "Scheduling and dispatch",
+      "Flat-rate pricing",
+      "Invoicing",
+      "Customer history",
+      "Maintenance agreements",
+      "Mobile field access",
+      "QuickBooks integration"
+    ],
+    "integrations": [
+      "QuickBooks",
+      "Google Calendar"
+    ],
+    "professionFit": [
+      "HVAC",
+      "Plumbing",
+      "Electrical",
+      "Home services trades"
+    ],
+    "alternatives": [
+      "Jobber",
+      "Housecall Pro",
+      "ServiceTitan",
+      "FieldPulse"
+    ],
+    "sources": [
+      "https://fieldedge.com/"
+    ],
+    "verifiedAt": "2026-05-12"
+  },
+  "trucksmarter": {
+    "pricingTiers": [
+      {
+        "name": "Free",
+        "price": 0,
+        "billingPeriod": "month",
+        "features": [
+          "Load board",
+          "Fuel savings",
+          "Factoring",
+          "ELD integration",
+          "DOT compliance tools"
+        ]
+      }
+    ],
+    "features": [
+      "Load board",
+      "Instant freight matching",
+      "Factoring services",
+      "Fuel card and savings",
+      "ELD integration",
+      "DOT compliance",
+      "Financial management for owner-operators"
+    ],
+    "integrations": [
+      "ELD devices",
+      "Factoring networks"
+    ],
+    "professionFit": [
+      "Owner-operator truckers",
+      "Independent freight carriers",
+      "Small trucking fleets"
+    ],
+    "alternatives": [
+      "Convoy",
+      "Truckstop.com",
+      "DAT",
+      "Motive"
+    ],
+    "sources": [
+      "https://help.trucksmarter.com/"
+    ],
+    "verifiedAt": "2026-05-12"
+  },
+  "lightspeed": {
+    "pricingTiers": [
+      {
+        "name": "Basic (Restaurant)",
+        "price": 69,
+        "billingPeriod": "month",
+        "features": [
+          "POS",
+          "Menu management",
+          "Reporting"
+        ]
+      },
+      {
+        "name": "Essential (Restaurant)",
+        "price": 189,
+        "billingPeriod": "month",
+        "features": [
+          "All Basic",
+          "Online ordering",
+          "Loyalty"
+        ]
+      },
+      {
+        "name": "Premium (Restaurant)",
+        "price": 399,
+        "billingPeriod": "month",
+        "features": [
+          "All Essential",
+          "Advanced analytics",
+          "API"
+        ]
+      },
+      {
+        "name": "Basic (Retail)",
+        "price": 89,
+        "billingPeriod": "month",
+        "features": [
+          "POS",
+          "Inventory",
+          "Reporting"
+        ]
+      },
+      {
+        "name": "Standard (Retail)",
+        "price": 179,
+        "billingPeriod": "month",
+        "features": [
+          "All Basic Retail",
+          "Multi-location"
+        ]
+      },
+      {
+        "name": "Advanced (Retail)",
+        "price": 339,
+        "billingPeriod": "month",
+        "features": [
+          "All Standard Retail",
+          "API",
+          "Advanced analytics"
+        ]
+      }
+    ],
+    "features": [
+      "Point of sale",
+      "Inventory management",
+      "Reporting and analytics",
+      "Online ordering (restaurant)",
+      "Loyalty programs",
+      "Employee management",
+      "Payment processing"
+    ],
+    "integrations": [
+      "Xero",
+      "QuickBooks",
+      "Shopify",
+      "Google",
+      "Uber Eats",
+      "DoorDash"
+    ],
+    "professionFit": [
+      "Restaurants",
+      "Cafes",
+      "Bars",
+      "Retail stores",
+      "Golf courses"
+    ],
+    "alternatives": [
+      "Toast",
+      "Square",
+      "Clover",
+      "TouchBistro"
+    ],
+    "sources": [
+      "https://www.lightspeedhq.com/partners/"
+    ],
+    "verifiedAt": "2026-05-12"
+  },
+  "answerforce": {
+    "pricingTiers": [
+      {
+        "name": "Starter",
+        "price": 299,
+        "billingPeriod": "month",
+        "features": [
+          "Live call answering",
+          "AI-assisted routing",
+          "Lead capture",
+          "Appointment scheduling"
+        ]
+      }
+    ],
+    "features": [
+      "Live and AI hybrid answering",
+      "Call routing",
+      "Lead capture",
+      "Appointment scheduling",
+      "After-hours coverage",
+      "White-label option for agencies"
+    ],
+    "integrations": [
+      "ServiceTitan",
+      "Jobber",
+      "Housecall Pro",
+      "CRM tools"
+    ],
+    "professionFit": [
+      "Home services",
+      "HVAC",
+      "Plumbing",
+      "Electrical",
+      "Contractors broadly"
+    ],
+    "alternatives": [
+      "Smith.ai",
+      "Rosie AI",
+      "Goodcall",
+      "Upfirst"
+    ],
+    "sources": [
+      "https://answerforce.com/partner/"
+    ],
+    "verifiedAt": "2026-05-12"
+  },
+  "fieldcamp": {
+    "pricingTiers": [
+      {
+        "name": "Pro",
+        "price": null,
+        "billingPeriod": "custom",
+        "features": [
+          "AI dispatcher",
+          "Job scheduling",
+          "Invoicing",
+          "CRM",
+          "Route optimization",
+          "Real-time tracking",
+          "Customer communication"
+        ]
+      }
+    ],
+    "features": [
+      "AI dispatch and scheduling agents",
+      "Drag-and-drop job scheduling",
+      "Invoicing and payments",
+      "AI CRM",
+      "Route optimization",
+      "Real-time technician tracking",
+      "Customer communication",
+      "Online booking",
+      "Mobile field access",
+      "Customizable workflows"
+    ],
+    "integrations": [],
+    "professionFit": [
+      "HVAC",
+      "Plumbing",
+      "Electrical",
+      "Cleaning",
+      "Landscaping",
+      "Pest control",
+      "Field service broadly"
+    ],
+    "alternatives": [
+      "Jobber",
+      "Housecall Pro",
+      "Roooster",
+      "QuoteIQ",
+      "ServiceM8"
+    ],
+    "sources": [
+      "https://fieldcamp.ai/partners/",
+      "https://dash.partnerstack.com/application?company=fieldcamp",
+      "https://fieldcamp.ai/"
+    ],
+    "verifiedAt": "2026-07-11"
+  }
+}
